@@ -2,7 +2,7 @@ from pages.login_page import LoginPage
 from pages.home_page import HomePage
 
 #TC1: Test login success with valid credentials
-def test_successful_login(page, email="indulax.88@gmail.com", password="Kiss@2567"):
+def test_successful_login(page, email="indu@gmail.com", password="612345"):
     login_page = LoginPage(page)
     home_page = HomePage(page)
     login_page.navigate()
